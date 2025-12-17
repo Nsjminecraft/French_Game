@@ -1,0 +1,15 @@
+# French Quiz Questions File
+# Format: question|option1|option2|option3|option4|correct_answer_number
+# Example: What is "Hello" in French?|Bonjour|Au revoir|Merci|S'il vous plaît|1
+
+# Add your questions below (one per line):
+What is "Hello" in French?|Bonjour|Au revoir|Merci|S'il vous plaît|1
+What is "Goodbye" in French?|Bonjour|Au revoir|Merci|Oui|2
+What is "Thank you" in French?|Non|Oui|Merci|Pardon|3
+What is "Yes" in French?|Non|Peut-être|Jamais|Oui|4
+What is "No" in French?|Oui|Non|Peut-être|Toujours|2
+What does "Je t'aime" mean?|I hate you|I love you|I miss you|I need you|2
+What is "Cat" in French?|Chien|Chat|Oiseau|Poisson|2
+What is "Dog" in French?|Chat|Chien|Lapin|Souris|2
+What does "Bonjour" mean?|Goodbye|Good night|Hello|See you|3
+What is "Water" in French?|Lait|Vin|Jus|Eau|4
